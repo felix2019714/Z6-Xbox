@@ -1,0 +1,12 @@
+{
+  "poll_ms": 25,
+  "sample_ms": 250,
+  "live_sample_ms": 60,
+  "pulse_ms": 100,
+  "stick_hold_ms": 180,
+  "debounce_ms": 25,
+  "front": {"property": "0x5007", "left_when": "dec"},
+  "rear": {"property": "0xD100", "left_when": "inc"},
+  "shutter": "0x400D",
+  "verified": {}
+}
